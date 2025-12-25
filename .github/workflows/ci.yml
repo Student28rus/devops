@@ -1,4 +1,4 @@
-name: CI Pipeline — Roma (Extended)
+name: CI Pipeline — Ruslan (Extended)
 
 on:
   push:
@@ -19,12 +19,12 @@ jobs:
       - name: Setup environment
         run: |
           echo "Setting up build environment..."
-          echo "Pipeline executed by: Roma"
+          echo "Pipeline executed by: Ruslan"
 
       - name: Compile application
         run: |
           echo "Compiling the application..."
-          echo "Compilation finished by Roma"
+          echo "Compilation finished by "
 
   # ============================
   # STAGE 2 — TESTING
@@ -39,12 +39,12 @@ jobs:
       - name: Run automated tests
         run: |
           echo "Executing unit tests..."
-          echo "All unit tests passed (Roma)"
+          echo "All unit tests passed "
 
       - name: Run system tests
         run: |
           echo "Running integration/system tests..."
-          echo "Integration tests succeeded (Roma)"
+          echo "Integration tests succeeded "
 
   code-linting:
     runs-on: self-hosted
@@ -56,7 +56,7 @@ jobs:
       - name: Lint source code
         run: |
           echo "Running code linting..."
-          echo "Linting completed by Roma"
+          echo "Linting completed by "
 
   # ============================
   # STAGE 2.5 — STATIC ANALYSIS
